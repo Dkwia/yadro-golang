@@ -349,7 +349,7 @@ func main() {
 		switch {
 		case p.Disqual:
 			state = "DISQUAL"
-		//if cleared - success but if player cleared and not left the dungeon he can't success in my opinion
+		//If the player clears the dungeon but doesn't leave it, he shouldn't receive SUCCESS.The result should be FAIL.
 		//case p.Completed && p.Left:
 		case p.Completed:
 			state = "SUCCESS"
