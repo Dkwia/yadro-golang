@@ -1,19 +1,5 @@
 package main
 
-type Config struct {
-	Floors   int    `json:"Floors"`
-	Monsters int    `json:"Monsters"`
-	OpenAt   string `json:"OpenAt"`
-	Duration int    `json:"Duration"`
-}
-
-type Event struct {
-	AbsTime int64
-	Player  int
-	ID      int
-	Extra   string
-}
-
 type Player struct {
 	ID int
 
@@ -42,10 +28,4 @@ type Player struct {
 	BossKillTime  int64
 
 	FloorCleared map[int]bool
-}
-
-type timeTracker struct {
-	day     int64
-	prevRaw int64
-	seen    bool
 }
